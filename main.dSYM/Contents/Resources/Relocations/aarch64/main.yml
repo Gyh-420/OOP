@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/mr.chi/Documents/Visual Studio Code/cpp/oop-task2/main'
+relocations:     []
+...
